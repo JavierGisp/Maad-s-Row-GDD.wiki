@@ -36,7 +36,7 @@ Durante el curso de la obra el jugador deberá tener en cuenta los siguientes re
 4. Filtros de aire para sobrevivir.
 5. Habilidades/herramientas
 
-#Ideas
+# Ideas
 
 ## Enemigos
 Actualmente solo existe el concepto de 2 enemigos:
