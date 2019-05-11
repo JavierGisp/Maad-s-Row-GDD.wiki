@@ -1,4 +1,4 @@
-**# Interfaces del jugador**
+# Interfaces del jugador**
 
 ## Menú principal
 No ahí grandes pretensiones con esta interfaz mas allá de que sea una interfaz útil por ello se optara por un menú se shell típico.
@@ -36,7 +36,7 @@ Durante el curso de la obra el jugador deberá tener en cuenta los siguientes re
 4. Filtros de aire para sobrevivir.
 5. Habilidades/herramientas
 
-**# Ideas**
+#**Ideas**
 
 ## Enemigos
 Actualmente solo existe el concepto de 2 enemigos:
