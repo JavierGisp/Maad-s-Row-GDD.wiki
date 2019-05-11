@@ -4,6 +4,7 @@
 No ahí grandes pretensiones con esta interfaz mas allá de que sea una interfaz útil por ello se optara por un menú se shell típico.
 
 **Referencias**
+![](https://game.capcom.com/manual/bio6/common/game/1101_1.jpg)
 
 ## Game loop principal
 Esta sera la interfaz principal del juego. En ella se dará la información necesaria para que el jugador pueda progresar. Consistirá en una interfaz contextual por tanto solo aparecerá la información necesaria cuando sea oportuna, por ejemplo al recibir daño se mostrara la vida etc.
@@ -48,6 +49,14 @@ Actualmente solo existe el concepto de 2 enemigos:
   **Referencias**
 
 ## Habilidades/herramientas
+Las habilidades del jugador básicamente consistirán el mejoras del equipo que lleva el personaje consigo mismo. Entre ellas podemos encontrar algunas como:
+
+1. Una distracción que podemos decidir cuando se activa
+
+2. Una armadura para resistir mas golpes.
+
+3. Mejoras para poder reducir el sonido que generamos.
+
 
 ## Armas
 El jugador contara básicamente con 3 armas, una cuerpo a cuerpo; una pistola; y una arma larga:
