@@ -40,12 +40,23 @@ Durante el curso de la obra el jugador deberá tener en cuenta los siguientes re
 
 ## Enemigos
 Actualmente solo existe el concepto de 2 enemigos:
+
 1. Un mutante normal que recuerda a un cadáver humano animalizado. Ademas cuentan con habilidades físicas aumentadas con las cuales intentaran darte caza y alimentarse de ti.
+   **Referencias**
+
 2. Un mutante que actuara de sensor. Físicamente hablando siguen pareciendo humanos pero sufren una clara obesidad ademas de que la parte superior de sus cráneos a sido substituida por un tentáculo con un ojo con el detecta mejor a las presas de los grupos de mutante. También son capaces de llamar a mas mutante para ayudarle en caso de necesidad.
+  **Referencias**
 
 ## Habilidades/herramientas
 
 ## Armas
+El jugador contara básicamente con 3 armas, una cuerpo a cuerpo; una pistola; y una arma larga:
+
+1. El arma cuerpo a cuerpo básicamente sera un cuchillo de caza típico. Un cuchillo mas para apuñalar y sesgar la carne de los huesos que para cortar per se.
+
+2. Como pistola se a decidido usar una típica pistola del calibre 45 típica del ejercito estadounidense de la época.
+
+3. El arma larga sera un fusil automático reglamentario de la OTAN que concuerde en estilo a los presentes en el periodo histórico en el que nos basamos.
 
 ## Personajes/narrativa
 El juego contara con 1 único personaje, Joshep, el cual es nuestro protagonista. Por tanto la narrativa del juego girara entorno a el y sus experiencias tanto en este nuevo mundo como en el anterior.
