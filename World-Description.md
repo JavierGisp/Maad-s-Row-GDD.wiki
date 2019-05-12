@@ -4,7 +4,7 @@
 
 Introducción:
 
-Es un mundo abierto concentrado en un hospital donde tendrás que escapar de él y sobrevivir.
+Es un mundo cerrado casi pasillero concentrado en un hospital donde tendrás que escapar de él y sobrevivir.
 
 ###  Ambiente:
 
@@ -20,7 +20,7 @@ La arquitectura se basa en los años 60, los aparatos electrónicos serán de es
 
 ###  Estética:
 
-La estética será bastante cartoon, las texturas serán bastante de colores claros, dado que es un hospital, pero tendrá algunas texturas oscuras para simbolizar el paso del tiempo y la destrucción del hospital.
+La estética será bastante cell shading, las texturas serán bastante de colores opacos, dado que es un hospital, pero tendrá algunas texturas oscuras para simbolizar el paso del tiempo y la destrucción del hospital.
 
 ### Referencias:
 
