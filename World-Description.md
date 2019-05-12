@@ -25,3 +25,9 @@ La estética será bastante cartoon, las texturas serán bastante de colores cla
 ### Referencias:
 
 Nuestras referencias principales podrían ser como el Dying Light, Resident Evil y Metro
+
+![](https://i.ytimg.com/vi/Xc2hhef-Nzo/maxresdefault.jpg)
+
+![](http://img4.meristation.com/files/imagenes/juegos/360/action/survival_horror/the_evil_within/1375383251-the-evil-within-4.jpg)
+
+![](https://cdn.vox-cdn.com/thumbor/cVtq_Mq3u_KxJDl9WnvOX0xbqwQ=/cdn.vox-cdn.com/uploads/chorus_asset/file/3319336/resident_evil_review_a_1920.0.jpg)
