@@ -1,4 +1,4 @@
-![](![prop (7)](https://user-images.githubusercontent.com/50328808/71771803-411caf00-2f41-11ea-887b-78f71b3a0393.png))
+!(![prop (7)](https://user-images.githubusercontent.com/50328808/71771803-411caf00-2f41-11ea-887b-78f71b3a0393.png)
 ![prop (3)](https://user-images.githubusercontent.com/50328808/71771795-35c98380-2f41-11ea-91a0-ba8aa9353891.png)
 
 ![prop (4)](https://user-images.githubusercontent.com/50328808/71771798-382bdd80-2f41-11ea-8ff6-0419c55b58f9.png)
