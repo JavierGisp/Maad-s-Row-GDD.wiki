@@ -1,4 +1,5 @@
-!(![prop (7)](https://user-images.githubusercontent.com/50328808/71771803-411caf00-2f41-11ea-887b-78f71b3a0393.png)
+![prop (7)](https://user-images.githubusercontent.com/50328808/71771803-411caf00-2f41-11ea-887b-78f71b3a0393.png)
+
 ![prop (3)](https://user-images.githubusercontent.com/50328808/71771795-35c98380-2f41-11ea-91a0-ba8aa9353891.png)
 
 ![prop (4)](https://user-images.githubusercontent.com/50328808/71771798-382bdd80-2f41-11ea-8ff6-0419c55b58f9.png)
@@ -6,7 +7,6 @@
 ![prop (5)](https://user-images.githubusercontent.com/50328808/71771800-3a8e3780-2f41-11ea-8a5c-1f57ef724ed0.png)
 
 ![Prop6](https://user-images.githubusercontent.com/50328808/71771878-01a29280-2f42-11ea-9a13-9421a5f5756f.png)
-
 
 ![prop (8)](https://user-images.githubusercontent.com/50328808/71771806-45e16300-2f41-11ea-87cb-e389b66f442e.png)
 
